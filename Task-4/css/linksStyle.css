@@ -1,0 +1,37 @@
+/* زرار عام */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    color: #fff;
+}
+
+/* ألوان مميزة */
+.btn-view {
+    background-color: #3498db;
+}
+.btn-view:hover {
+    background-color: #2980b9;
+}
+
+.btn-edit {
+    background-color: #f1c40f;
+    color: #333;
+}
+.btn-edit:hover {
+    background-color: #d4ac0d;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+}
+.btn-delete:hover {
+    background-color: #c0392b;
+}
